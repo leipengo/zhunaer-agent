@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6ee">
+  <title>住哪儿 · 租房与买房助手</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <svg aria-hidden="true" viewBox="0 0 40 40" width="37" height="37">
+        <path fill="currentColor" d="M3 18Q3 15 6 13L17 4Q20 2 23 4L34 13Q37 15 37 18V31Q37 37 31 37H9Q3 37 3 31Z"/>
+        <path fill="#ffe6a7" d="M12 23a8 8 0 1 1 16 0q0 5-8 11-8-6-8-11"/>
+        <circle cx="20" cy="23" r="3.5" fill="currentColor"/>
+      </svg>住哪儿
+    </div>
+    <span id="edition" class="local" hidden></span>
+    <button id="restart" class="text-btn" type="button" hidden>重新找房</button>
+  </header>
+  <main>
+    <section id="intro">
+      <div>
+        <p class="overline">租房 · 买房</p>
+        <h1>想住在什么样的家里？</h1>
+        <p>说说地点、预算和最在意的条件，我会帮你查找房源、核对细节。</p>
+      </div>
+      <svg class="scene" viewBox="0 0 240 125" aria-hidden="true">
+        <circle cx="169" cy="42" r="31" fill="#f2c97a"/>
+        <path d="M2 107Q81 52 138 92Q200 63 238 107Z" fill="#b8d2bd"/>
+        <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2">
+          <path d="M13 107H226M20 115H80M143 115H209M51 39q5-4 10 2 3-7 11-6M71 21q4-3 9 2 3-6 8-5"/>
+          <path fill="#fcf9ec" d="M58 107V65L91 35H138L168 66V107Z"/>
+          <path fill="#7ca899" d="M91 35H141L174 67H124Z"/>
+          <path d="M52 70L91 35L124 67V107M75 107V81H93V107M137 82H155V94H137ZM146 82V94"/>
+          <circle cx="91" cy="60" r="6" fill="#f2c97a"/>
+          <path fill="#7ca899" d="M195 94q-20-3-4-35 6-15 13 0 15 35-9 35Z"/>
+          <path d="M197 107V78M197 89L191 83"/>
+        </g>
+      </svg>
+    </section>
+    <form id="composer" autocomplete="off">
+      <div id="examples">
+        <span>试试示例</span>
+        <button data-example="rent" type="button">租房</button>
+        <button data-example="buy" type="button">买房</button>
+      </div>
+      <label for="request" id="prompt" class="sr">找房需求</label>
+      <textarea id="request" required maxlength="600" rows="3" placeholder="例如，想在深圳南山租个两房，每月 7000 元以内，要有电梯，能养猫。"></textarea>
+      <div class="actions">
+        <span id="count">0 / 600</span>
+        <button id="go" type="submit" class="primary">
+          <span>查找房源</span>
+          <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 12H20M13 5L20 12L13 19"/></svg>
+        </button>
+      </div>
+    </form>
+    <p id="privacy">本服务不保存找房历史。搜索会联网查询公开房源，启用视觉识别后，公开房源图片可能会发往已配置的视觉模型。请勿填写手机号、身份证号或精确住址。</p>
+    <div id="status" role="status" aria-live="polite"></div>
+    <section id="summary" aria-label="当前需求" hidden></section>
+    <section id="results" aria-label="房源结果" hidden></section>
+  </main>
+  <footer>房源价格以挂牌页为准，实际在售、在租及权属情况需另行确认。</footer>
+  <dialog id="lightbox" aria-labelledby="caption">
+    <div><strong id="caption"></strong><button id="close" type="button" aria-label="关闭大图">×</button></div>
+    <img id="full" alt="房源图片">
+    <a id="save" download="住哪儿-房源图片.jpg">下载图片 ↓</a>
+  </dialog>
+</body>
+</html>
