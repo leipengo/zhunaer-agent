@@ -11,7 +11,8 @@
   --shadow: 0 10px 30px rgba(24,57,50,.055);
 }
 * {box-sizing: border-box}
-[hidden], :empty:is(#status,.notice,.tags,.place) {display:none}
+[hidden] {display:none !important}
+:empty:is(#status,.notice,.tags,.place) {display:none}
 body {
   margin: 0;
   color: var(--ink);
