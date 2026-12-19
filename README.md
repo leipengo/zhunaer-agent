@@ -5,6 +5,8 @@
 > 在深圳南山整租两房，月租不超过 7000 元，希望有阳台。  
 > 中山三乡买别墅，总价 260 万以内，想要带卷帘门的车库，内门能直接进屋。
 
+[在 OpenAgent 打开住哪儿](https://openagent.org/zh-CN/agents/agt_bf31c6c8ab1249e5ae7391db7adff63c) · [开始新的找房对话](https://openagent.org/zh-CN/chat/agt_bf31c6c8ab1249e5ae7391db7adff63c?new=1)
+
 ## 怎么用
 
 1. 打开首页，输入城市、预算和要求。可在下一条补充金额、片区或房型。买房按万元总价，租房按元/月。输入有歧义时会追问。
